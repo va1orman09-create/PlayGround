@@ -1,0 +1,2 @@
+const http=require('http'),fs=require('fs'),path=require('path');
+const server=http.createServer((req,res)=>{let p=req.url==='/'?'/index.html':req.url.split('?')[0];p=path.join(__dirname,p);fs.readFile(p,(e,d)=>{if(e){res.statusCode=404;res.end('Not found');return}const ext=path.extname(p);res.setHeader('Content-Type',ext==='.js'?'text/javascript':ext==='.css'?'text/css':'text/html');res.end(d)})});server.listen(3002,'0.0.0.0',()=>console.log('Server running http://0.0.0.0:3002'));

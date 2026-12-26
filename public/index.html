@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Counter Strike 2 — Mobile Arena</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="topbar">
+      <div class="roundbox"><span class="ctdot"></span><b id="ctScore">0</b></div>
+      <div class="timer" id="timer">1:45</div>
+      <div class="roundbox"><span class="tdot"></span><b id="tScore">0</b></div>
+    </div>
+
+    <div class="crosshair" id="crosshair"><i></i><i></i><i></i><i></i></div>
+
+    <div class="bottom-left">
+      <div class="hp"><span class="heart">+</span><b id="health">100</b></div>
+      <div class="armor">⬟ <b id="armor">100</b></div>
+    </div>
+
+    <div class="bottom-right">
+      <div class="ammo"><b id="ammo">30</b><span>/ 90</span></div>
+      <div class="weapon">AK-47</div>
+    </div>
+  </div>
+
+  <div id="joystick"><div id="stick"></div></div>
+  <button id="fire" aria-label="Fire">FIRE</button>
+  <button id="reload" aria-label="Reload">↻</button>
+
+  <div id="startScreen">
+    <div class="menuLogo">
+      <div class="counter">COUNTER</div>
+      <div class="strike">STRIKE <em>2</em></div>
+    </div>
+    <button id="startBtn">DEPLOY</button>
+    <p>MOBILE OPERATIONS • DUST ARENA</p>
+  </div>
+
+  <div id="killFeed"></div>
+  <div id="damageFlash"></div>
+
+  <script src="game.js"></script>
+</body>
+</html>
